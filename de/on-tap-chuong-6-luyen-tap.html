@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn tập chương VI - Luyện tập</title>
+<style>:root{--m:#93C5FD}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.ly-thuyet{--n:#4F46E5}body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+.loc{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
+.loc button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:99px;padding:5px 12px;font-size:.86rem;font-weight:600;min-height:36px}
+.loc button.dang{background:var(--n);color:#fff;border-color:var(--n)}
+/* lý thuyết */
+.lt-ml{background:#fff;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);border-radius:14px;padding:12px 16px;margin:16px 0}
+.lt-ml b{display:block;color:var(--n);margin-bottom:6px}
+.lt-ml ol{margin:0;padding-left:20px;display:grid;gap:4px}
+.lt-ml a{color:#1e293b;text-decoration:none}.lt-ml a:hover{color:var(--n);text-decoration:underline}
+.lt-sec{font-size:1.22rem;color:var(--n);margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid color-mix(in srgb,var(--n) 25%,#dde);scroll-margin-top:76px}
+.lt-sub{font-size:1.05rem;color:#1e293b;margin:18px 0 8px}
+.lt-doan{background:#fff;border:1px solid color-mix(in srgb,var(--m) 35%,#e2e8f0);border-radius:12px;padding:12px 16px;margin:10px 0}
+.khung-lt{border-radius:12px;padding:12px 16px;margin:12px 0;border:1px solid transparent;border-left-width:5px}
+.khung-lt .ktd{font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.k-dn{background:#EFF6FF;border-color:#BFDBFE;border-left-color:#2563EB}.k-dn .ktd{color:#1D4ED8}
+.k-dl{background:#EEF2FF;border-color:#C7D2FE;border-left-color:#4F46E5}.k-dl .ktd{color:#4338CA}
+.k-tc{background:#F0FDFA;border-color:#99F6E4;border-left-color:#0D9488}.k-tc .ktd{color:#0F766E}
+.k-ct{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}.k-ct .ktd{color:#B45309}
+.k-cy{background:#FEF2F2;border-color:#FECACA;border-left-color:#DC2626}.k-cy .ktd{color:#B91C1C}
+.k-pp{background:#ECFDF5;border-color:#A7F3D0;border-left-color:#059669}.k-pp .ktd{color:#047857}
+.vd{background:#fff;border:1px solid #cbd5e1;border-left:5px solid var(--n);border-radius:12px;padding:12px 16px;margin:14px 0}
+.vd .ktd{font-weight:700;color:var(--n);margin-bottom:6px}
+.lt-chuyen{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px;padding-top:16px;border-top:1px solid #d5dfe1}
+.lt-chuyen a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:10px;color:#fff;text-decoration:none;font-weight:600;font-size:.94rem}
+.lt-chuyen a:hover{filter:brightness(1.1)}
+.lt-chuyen .luyen-tap{background:#2C5D96}.lt-chuyen .lam-bai{background:#BA3A2C}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau,.khung-lt,.vd{padding:10px 12px}}
+@media print{.dau,.cc,footer,.bangso,.dieu,.loc,.lt-chuyen{display:none}.cau,.vd,.khung-lt{break-inside:avoid}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="luyen-tap">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>Ôn tập chương VI</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-muc="H" data-da="A"><header><span class="so">Câu 1</span><span class="muc mH" title="Mã ID: 2D6H2-1">Thông hiểu</span></header><div class="de">Chuồng I có 5 con gà mái, 2 con gà trống. Chuồng II có 3 con gà mái, 5 con gà trống. Bác Mai bắt một con gà trong số đó theo cách sau: Bác tung một con xúc xắc cân đối, đồng chất. Nếu số chấm chia hết cho 3 thì bác chọn chuồng I, nếu số chấm không chia hết cho 3 thì bác chọn chuồng II. Sau đó, từ chuồng đã chọn bác bắt ngẫu nhiên một con gà. Xác suất để bác Mai bắt được con gà mái là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{41}{84}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{43}{84}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{11}{21}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{17}{42}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $A$ là biến cố: “ Bác Mai bắt được con gà mái”.<br>
+		Gọi $B_1$ là biến cố: “ tung con xúc xắc được số chấm chia hết cho $3$”   suy ra $\mathrm{P}\left(B_1\right)=\dfrac{2}{6}=\dfrac{1}{3}$.<br>
+		Gọi $B_2$ là biến cố: “ tung con xúc xắc được số chấm không chia hết cho $3$”   suy ra $\mathrm{P}\left(B_2\right)=\dfrac{4}{6}=\dfrac{2}{3}$.<br>
+		Ta có xác suất bắt được gà mái từ chuồng I là $\mathrm{P}\left(A\mid B_1\right)=\dfrac{5}{7}$.<br>
+		Ta có xác suất bắt được gà mái từ chuồng II là $\mathrm{P}\left(A\mid B_2\right)=\dfrac{3}{8}$.<br>
+		Áp dụng công thức xác suất toàn phần ta có
+		$$\mathrm{P}(A)=\mathrm{P}\left(B_1\right)\cdot \mathrm{P}\left(A\mid B_1\right)+\mathrm{P}\left(B_2\right)\cdot \mathrm{P}\left(A\mid B_2\right)=\dfrac{1}{3}\cdot \dfrac{5}{7}+\dfrac{2}{3}\cdot \dfrac{3}{8}=\dfrac{41}{84}.$$
+		Vậy xác suất để bác Mai bắt được con gà mái là $\dfrac{41}{84}$.</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-muc="N" data-da="A"><header><span class="so">Câu 2</span><span class="muc mN" title="Mã ID: 2D6N1-2">Nhận biết</span></header><div class="de">Cho $\mathrm{P}(A)=\dfrac{2}{5}$; $\mathrm{P}\left(B\mid A\right)=\dfrac{1}{3}$. Giá trị của $\mathrm{P}(AB)$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{2}{15} $</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{3}{16}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{1}{5}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{4}{15}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}\left(B\mid A\right)=\dfrac{2}{5}\cdot \dfrac{1}{3}=\dfrac{2}{15}$.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-muc="N" data-da="D"><header><span class="so">Câu 3</span><span class="muc mN" title="Mã ID: 2D6N1-2">Nhận biết</span></header><div class="de">Cho $\mathrm{P}(A)=\dfrac{2}{5}$; $\mathrm{P}\left(B\mid \overline{A}\right)=\dfrac{1}{4}$. Giá trị của $\mathrm{P}\left(B\overline{A}\right)$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{1}{7} $</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{4}{19}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{4}{21}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$ \dfrac{3}{20}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\mathrm{P}\left(B\overline{A}\right)=\mathrm{P}\left(B\mid \overline{A}\right)\cdot \mathrm{P}\left(\overline{A}\right) =\dfrac{1}{4}\cdot \dfrac{3}{5}=\dfrac{3}{20}$.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-muc="H" data-da="A"><header><span class="so">Câu 4</span><span class="muc mH" title="Mã ID: 2D6H1-2">Thông hiểu</span></header><div class="de">An có một túi gồm một số chiếc kẹo cùng loại, chỉ khác màu, trong đó có $6$ chiếc kẹo sô-cô-la đen, còn lại là $4$ chiếc kẹo sô-cô-la trắng. An lấy ngẫu nhiên $1$ chiếc kẹo trong túi để cho Bình, rồi lại lấy ngẫu nhiên tiếp 1 chiếc kẹo nữa trong túi và cũng đưa cho Bình. Xác suất để Bình nhận được $2$ chiếc kẹo sô-cô-la đen là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{1}{3} $</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{1}{4}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{2}{5}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{3}{7}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $A$ là biến cố: “ An lấy lần 1 được 1 chiếc kẹo sô-cô-la đen”   và $B$ là biến cố: “ An lấy lần 2 được 1 chiếc kẹo sô-cô-la đen”.<br>
+		Khi đó $AB$ là biến cố: “ Cả hai lần đều lấy được kẹo sô-cô-la đen”.<br>
+		Ta có $\mathrm{P}(A)=\dfrac{n(A)}{n\left(\Omega\right)}=\dfrac{6}{10}$.<br>
+		Sau khi lấy 1 chiếc kẹo sô-cô-la đen thì xác suất để chọn 1 chiếc kẹo sô-cô-la đen trong hộp đựng $5$ chiếc kẹo sô-cô-la đen, còn lại là $4$ chiếc kẹo sô-cô-la trắng là $\mathrm{P}\left(B\mid A\right)=\dfrac{5}{9}$.<br>
+		Khi đó $\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}\left(B\mid A\right)=\dfrac{6}{10}\cdot \dfrac{5}{9}=\dfrac{1}{3}$.<br>
+		Xác suất để Bình nhận được $2$ chiếc kẹo sô-cô-la đen là $\dfrac{1}{3}$.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-muc="H" data-da="B"><header><span class="so">Câu 5</span><span class="muc mH" title="Mã ID: 2D6H1-2">Thông hiểu</span></header><div class="de">An có một túi gồm một số chiếc kẹo cùng loại, chỉ khác màu, trong đó có $6$ chiếc kẹo sô-cô-la đen, còn lại là $4$ chiếc kẹo sô-cô-la trắng. An lấy ngẫu nhiên $1$ chiếc kẹo trong túi để cho Bình, rồi lại lấy ngẫu nhiên tiếp 1 chiếc kẹo nữa trong túi và cũng đưa cho Bình. Xác suất để Bình nhận được $2$ chiếc kẹo sô-cô-la trắng là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{1}{5}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$ \dfrac{2}{15}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{3}{16}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{4}{17}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $A$ là biến cố: “ An lấy lần 1 được 1 chiếc kẹo sô-cô-la trắng”   và $B$ là biến cố: “ An lấy lần 2 được 1 chiếc kẹo sô-cô-la trắng”.<br>
+		Khi đó $AB$ là biến cố: “ Cả hai lần đều lấy được kẹo sô-cô-la trắng”.<br>
+		Ta có $\mathrm{P}(A)=\dfrac{n(A)}{n\left(\Omega\right)}=\dfrac{4}{10}$.<br>
+		Sau khi lấy 1 chiếc kẹo sô-cô-la trắng thì xác suất để chọn 1 chiếc kẹo sô-cô-la trắng trong hộp đựng $6$ chiếc kẹo sô-cô-la đen, còn lại là $3$ chiếc kẹo sô-cô-la trắng là $\mathrm{P}\left(B\mid A\right)=\dfrac{3}{9}$.<br>
+		Khi đó $\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}\left(B\mid A\right)=\dfrac{4}{10}\cdot \dfrac{3}{9}=\dfrac{2}{15}$.<br>
+		Xác suất để Bình nhận được $2$ chiếc kẹo sô-cô-la trắng là $\dfrac{4\cdot 3}{10\cdot 9}=\dfrac{2}{15}$.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-muc="H" data-da="D"><header><span class="so">Câu 6</span><span class="muc mH" title="Mã ID: 2D6H1-2">Thông hiểu</span></header><div class="de">An có một túi gồm một số chiếc kẹo cùng loại, chỉ khác màu, trong đó có $6$ chiếc kẹo sô-cô-la đen, còn lại là $4$ chiếc kẹo sô-cô-la trắng. An lấy ngẫu nhiên $1$ chiếc kẹo trong túi để cho Bình, rồi lại lấy ngẫu nhiên tiếp 1 chiếc kẹo nữa trong túi và cũng đưa cho Bình. Xác suất để Bình nhận được chiếc kẹo sô-cô-la đen ở lần thứ nhất và chiếc kẹo sô-cô-la trắng ở lần thứ hai là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\dfrac{1}{5}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\dfrac{3}{16}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\dfrac{1}{4}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\dfrac{4}{15}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $A$ là biến cố: “ Bình nhận được chiếc kẹo ở lần đầu tiên là đen”   và $B$ là là biến cố: “ Bình nhận được chiếc kẹo ở lần 2 là trắng”.<br>
+		Ta có $\mathrm{P}(A)=\dfrac{3}{5}$ và $\mathrm{P}\left(B\mid A\right)=\dfrac{4}{9}$.<br>
+		Khi đó $\mathrm{P}\left(B\mid A\right)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)}\Rightarrow \mathrm{P}(AB)=\mathrm{P}\left(B\mid A\right)\cdot \mathrm{P}(A)=\dfrac{3}{5}\cdot \dfrac{4}{9}=\dfrac{4}{15}$.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c7" data-n="7" data-loai="tf" data-muc="H" data-da="DDDS"><header><span class="so">Câu 1</span><span class="muc mH" title="Mã ID: 2D6H1-1">Thông hiểu</span></header><div class="de">Để thử nghiệm tác dụng điều trị bệnh mất ngủ của hai loại thuốc $X$ và $Y$, người ta tiến hành thử nghiệm trên $4\,000$ người bệnh tình nguyện. Kết quả được cho trong bảng thống kê sau.
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Kết quả / Dùng thuốc</td><td>$X$</td><td>$Y$</td></tr><tr><td>Khỏi bệnh</td><td>$1\,600$</td><td>$1\,200$</td></tr><tr><td>Không khỏi bệnh</td><td>$800$</td><td>$400$</td></tr></table></span>
+</div>
+Chọn ngẫu nhiên $1$ người bệnh tham gia tình nguyện thử nghiệm thuốc. Xét tính đúng sai của các khẳng định sau.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Số phần tử của không gian mẫu là $n(\Omega)=4\\,000$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Biết người đó uống thuốc $X$, xác suất để người đó khỏi bệnh là $\dfrac{2}{3}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Biết người đó khỏi bệnh, xác suất để người đó uống thuốc $Y$ là $\dfrac{3}{7}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Xác suất để người được chọn khỏi bệnh là $\dfrac{3}{5}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <ol type=a><li>Không gian mẫu là tập hợp gồm $4000$ người điều trị bệnh nên $n\left(\Omega\right)=4000$.<br>
+			Gọi $A$ là biến cố: “ Người đó khỏi bệnh”   và $B$ là biến cố: “ Người đó uống thuốc $X$”.<br>
+			Khi đó $AB$ là biến cố: “ Người đó khỏi bệnh và uống thuốc $X$”.<br>
+			Ta có số người uống thuốc $X$ là $1600+800=2400$ nên $n(B)=2400\Rightarrow \mathrm{P}(B)=\dfrac{2400}{4000}=\dfrac{3}{5}$.<br>
+			Trong những người khỏi bệnh và uống thuốc $X$ có $1600$ người nên $n(AB)=1600\Rightarrow \mathrm{P}(AB)=\dfrac{1600}{4000}=\dfrac{2}{5}$.<br>
+			Ta có $\mathrm{P}\left(A\mid B\right)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{2}{5}:\dfrac{3}{5}=\dfrac{2}{3}$.<br>
+			Vậy xác suất để người đó khỏi bệnh nếu biết người đó uống thuốc $X$ là $\dfrac{2}{3}$.
+			</li><li>Gọi $C$ là biến cố: “ Người đó uống thuốc $Y$”   và $D$ là biến cố: “ Người đó khỏi bệnh”.<br>
+			Khi đó $CD$ là biến cố: “ Người đó uống thuốc $Y$ và khỏi bệnh”.<br>
+			Ta có số người khỏi bệnh là $1600+1200=2800$ nên $$n(D)=2800\Rightarrow \mathrm{P}(D)=\dfrac{2800}{4000}=\dfrac{7}{10}.$$<br>
+			Có $1200$ người uống thuốc $Y$ và khỏi bệnh nên $n(CD)=1200\Rightarrow \mathrm{P}(CD)=\dfrac{1200}{4000}=\dfrac{3}{10}$.<br>
+			Ta có $\mathrm{P}\left(C\mid D\right)=\dfrac{\mathrm{P}(CD)}{\mathrm{P}(D)}=\dfrac{3}{10}:\dfrac{7}{10}=\dfrac{3}{7}$.<br>
+			Vậy xác suất để người bệnh đó uống thuốc $Y$, biết rằng người đó khỏi bệnh là $\dfrac{3}{7}$.
+		</li></ol>
+<ul><li><b>d) Sai:</b> Có $2\,800$ người khỏi bệnh trên $4\,000$ người nên xác suất khỏi bệnh là $\dfrac{2\,800}{4\,000}=\dfrac{7}{10}$.
+</li></ul></div></section>
+<section class="cau" id="c8" data-n="8" data-loai="tf" data-muc="H" data-da="DDDS"><header><span class="so">Câu 2</span><span class="muc mH" title="Mã ID: 2D6H1-1">Thông hiểu</span></header><div class="de">Một nhóm có $25$ học sinh, trong đó $14$ học sinh học khá môn Toán, $16$ học sinh học khá môn Vật lí, $1$ em không học khá cả hai môn Toán và Vật lí. Chọn ngẫu nhiên một học sinh trong số đó. Xét tính đúng sai của các khẳng định sau.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Số học sinh học khá cả hai môn Toán và Vật lí là $6$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Xác suất để học sinh được chọn học khá môn Toán đồng thời học khá môn Vật lí là $\dfrac{6}{25}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Xác suất để học sinh được chọn học khá môn Toán nhưng không học khá môn Vật lí là $\dfrac{8}{25}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Biết học sinh được chọn học khá môn Vật lí, xác suất để học sinh đó học khá môn Toán là $\dfrac{1}{2}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Chọn bất kì một học sinh trong $25$ học sinh nên số phần tử không gian mẫu là $n\left(\Omega\right)=25$.
+		<ol type=a><li>Gọi $C$ là biến cố: “ Học sinh được chọn học khá môn Toán, đồng thời học khá môn Vật lí”.<br>
+			Ta có số học sinh học khá cả Toán và Vật lí là $14+16-24=6$ nên $n(C)=6$.<br>
+			Xác suất để chọn được học sinh học khá môn Toán, đồng thời học khá môn Vật lí là $$\mathrm{P}(C)=\dfrac{n(C)}{n\left(\Omega\right)}=\dfrac{6}{25}.$$
+			</li><li>Gọi $D$ là biến cố: “ Học sinh được chọn học khá môn Toán, nhưng không học khá môn Vật lí”.<br>
+			Vì số học sinh chỉ học khá môn Toán là $14-6=8$ nên $n(D)=8$.<br>
+			Xác suất để chọn được học sinh học khá môn Toán, nhưng không học khá môn Vật lí là $$\mathrm{P}(D)=\dfrac{8}{25}.$$
+			</li><li>Gọi $A$ là biến cố: “ Học sinh được chọn học khá môn Toán”   và $B$ là biến cố: “ Học sinh được chọn học khá môn Vật lí”   nên $AB$ là biến cố: “ Học sinh được chọn học khá môn Toán và Vật lí”.<br>
+			Có $16$ học sinh học khá môn Vật lí nên $n(B)=16\Rightarrow \mathrm{P}(B)=\dfrac{16}{25}$.<br>
+			Ta có $\mathrm{P}(AB)=\dfrac{6}{25}$.<br>
+			Khi đó xác suất để chọn được học sinh học khá môn Toán, biết rằng học sinh đó học khá môn Vật lí là
+			$$\mathrm{P}\left(A\mid B\right)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{\frac{6}{25}}{\frac{16}{25}}=\dfrac{3}{8}.$$
+		</li></ol>
+(Vậy ý a, b, c đúng; ý d sai vì $\mathrm{P}(A\mid B)=\dfrac{3}{8}$.)</div></section>
+<h2 class="phan">PHẦN III. Trả lời ngắn</h2>
+<section class="cau" id="c9" data-n="9" data-loai="sa" data-muc="H" data-da="0,32"><header><span class="so">Câu 1</span><span class="muc mH" title="Mã ID: 2D6H2-2">Thông hiểu</span></header><div class="de">Một loại vaccine được tiêm ở địa phương $X$. Người có bệnh nền thì với xác suất $0{,}35$ có phản ứng phụ sau tiêm, người không có bệnh nền thì chỉ có phản ứng phụ sau tiêm với xác suất $0{,}16$. Chọn ngẫu nhiên một người được tiêm vaccine và người này có phản ứng phụ. Tính xác suất để người này có bệnh nền, biết rằng tỉ lệ người có bệnh nền ở địa phương $X$ là $18\%$ (làm tròn kết quả đến hàng phần trăm).</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 1"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $A$ là biến cố: “ Người được chọn có bệnh nền”   và $B$ là biến cố: “ Người này có phản ứng phụ sau tiêm”.<br>
+		Ta có $\mathrm{P}(A)=0{,}18$; $\mathrm{P}\left(\overline{A}\right)=0{,}82$.<br>
+		$\mathrm{P}\left(B\mid A\right)$ là xác suất để một người bệnh có phản ứng sau tiêm với điều kiện có bệnh nền, suy ra $\mathrm{P}\left(B\mid A\right)=0{,}35$.<br>
+		$\mathrm{P}\left(B\mid \overline{A}\right)$ là xác suất để một người bệnh có phản ứng sau tiêm với điều kiện không có bệnh nền, suy ra $\mathrm{P}\left(B\mid \overline{A}\right)=0{,}16$.<br>
+		Theo công thức Bayes, ta được
+		$$\mathrm{P}\left(A\mid B\right)=\dfrac{\mathrm{P}(A)\cdot \mathrm{P}\left(B\mid A\right)}{\mathrm{P}(A)\cdot \mathrm{P}\left(B\mid A\right)+\mathrm{P}\left(\overline{A}\right)\cdot \mathrm{P}\left(B\mid \overline{A}\right)}=\dfrac{0{,}18\cdot 0{,}35}{0{,}18\cdot 0{,}35+0{,}82\cdot 0{,}16}=\dfrac{315}{971}\approx 0{,}32.$$</div></section>
+</main>
+<footer>MCT MATH – Thầy Mai Công Tới · Học online Toán 12 học kì 2</footer>
+<script id="du-lieu" type="application/json">{"ban": "luyen-tap", "ma": "on-tap-chuong-6", "ten": "Ôn tập chương VI", "phut": 45, "gas": "", "tong": 4.0, "coTuLuan": false}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+var TEN_MUC={N:'Nhận biết',H:'Thông hiểu',V:'Vận dụng',C:'Vận dụng cao'};
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau,.vd');if(!c)return;
+  if(b.classList.contains('lgb')){moLG(c,c.querySelector('.lg').hidden);return}
+  if(!c.classList.contains('cau'))return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g||!b)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* thanh lọc mức độ (khi có từ 2 mức độ trở lên) */
+function taoLoc(khiDoi){
+  var dem={N:0,H:0,V:0,C:0},co=0;
+  CAU.forEach(function(c){var m=c.dataset.muc;if(m&&dem[m]!==undefined){if(!dem[m])co++;dem[m]++}});
+  if(co<2)return null;
+  var d=tao('div','loc');d.setAttribute('role','group');d.setAttribute('aria-label','Lọc theo mức độ');
+  var ds=[['','Tất cả ('+CAU.length+')']];
+  ['N','H','V','C'].forEach(function(m){if(dem[m])ds.push([m,TEN_MUC[m]+' ('+dem[m]+')'])});
+  ds.forEach(function(x,idx){
+    var b=nut(x[1],function(){
+      d.querySelectorAll('button').forEach(function(k){k.classList.toggle('dang',k===b)});
+      khiDoi(x[0]);
+    },d,idx===0?'dang':'');
+    b.dataset.m=x[0];
+  });
+  return d;
+}
+/* ===== Lý thuyết ===== */
+function lyThuyet(){
+  var vds=[].slice.call(document.querySelectorAll('.vd'));
+  if(vds.some(function(v){return v.querySelector('.lg')})){
+    var het=nut('Hiện tất cả lời giải ví dụ',function(){
+      var mo=het.getAttribute('aria-pressed')!=='true';
+      het.setAttribute('aria-pressed',mo);
+      het.textContent=mo?'Ẩn lời giải ví dụ':'Hiện tất cả lời giải ví dụ';
+      vds.forEach(function(v){moLG(v,mo)});
+    });
+  }
+  nut('In / Lưu PDF',function(){window.print()});
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},muc='',ds=CAU.slice(),bs=bangSo(function(c){var idx=ds.indexOf(c);if(idx>=0)den(idx)}),dem=tao('span');
+  var loc=taoLoc(function(m){
+    muc=m;
+    ds=m?CAU.filter(function(c){return c.dataset.muc===m}):CAU.slice();
+    CAU.forEach(function(c){var b=nutSo(c);if(b)b.hidden=ds.indexOf(c)<0});
+    den(0);
+  });
+  than.prepend(bs);if(loc)than.prepend(loc);
+  cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,ds.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',ds[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:muc?st.i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=ds.length)return;i=k;CAU.forEach(function(c){c.hidden=c!==ds[i]});d.children[0].disabled=i===0;d.children[1].disabled=i===ds.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&Math.abs(o.tong-10)>1e-6)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined){to(c,true);var bao=c.querySelector('.bao');if(bao){bao.hidden=false;bao.textContent=r==='dung'?'✓ Chính xác!':'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}}
+      else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}
+      var ccEl=c.querySelector('.cc');if(ccEl)ccEl.hidden=false;
+      moLG(c,true);});
+    if(CAU.some(function(c){return c.querySelector('.lg')})){
+      var nutAn=nut('Ẩn tất cả lời giải',function(){
+        var dangMo=nutAn.dataset.mo!=='0';
+        nutAn.dataset.mo=dangMo?'0':'1';
+        nutAn.textContent=dangMo?'Hiện tất cả lời giải':'Ẩn tất cả lời giải';
+        CAU.forEach(function(c){moLG(c,!dangMo)});
+      },kq,'nutto');
+      nutAn.style.marginTop='10px';
+    }
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+({'ly-thuyet':lyThuyet,'luyen-tap':luyenTap,'lam-bai':lamBai})[D.ban]();
+})();
+
+</script>
+</body>
+</html>
